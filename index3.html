@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #title {
+            color:mediumturquoise;
+            background-color: black;
+            background-position: center;
+            background-size: cover;
+            background: url("https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_960_720.jpg")
+            padding-box;
+            width: 190px;
+            right: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Hello, World!</h1>
+    <p class="altun">BUNA BAXAQ</p>
+</body>
+<script>
+    let arr=[1,2,3,3,3,4,5,6,7,6,7,3,2,3,3,8,9];
+  let x=arr.reduce((a,b)=>{
+    if(a[b]){
+        a[b]++;
+    }else{
+        a[b]=1;
+    }    return a;
+  },{});
+    console.log(x); //her elemenin nece defe tekrarlandigini gosteren obyekt
+    </script>
+    <style>
+        ::selection {
+            color: #000;
+            background-color: #ff0055;
+        }
+    </style>
+</html>
